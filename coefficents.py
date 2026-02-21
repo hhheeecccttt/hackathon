@@ -35,7 +35,8 @@ with open("ALL_CHANGES.txt", "r") as data:
         previousValue = categorize(move)
     coef = normalize(coef)
 
-print(coef)
+for row in coef:
+    print(sum(row))
 
 
 
