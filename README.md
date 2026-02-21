@@ -1,3 +1,4 @@
-bot
+INSTRUCTIONS
 
-this project is sponsored by the cornlab
+pip install streamlit
+streamlit run simulation.py
