@@ -1,8 +1,8 @@
 previousValue = 0
 
-numBins = 18
+numBins = 30
 coef = [[0] * numBins for _ in range(numBins)]
-binEdges = [-10, -8, -6, -4, -3, -2, -1, -0.5, 0, 0.5, 1, 2, 3, 4, 6, 8, 10]
+binEdges = [-10, -8, -6, -4, -3, -2, -1.5, -1, -0.75, -0.5, -0.4, -0.3, -0.2, -0.1, 0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.75, 1, 1.5, 2, 3, 4, 6, 8, 10]
 
 def categorize(value):
     if value <= binEdges[0]:
@@ -12,7 +12,7 @@ def categorize(value):
     for i in range(len(binEdges)-1):
         if binEdges[i] <= value < binEdges[i+1]:
             return i
-        
+
 def normalize(array):
     for i, row in enumerate(array):
         rowSum = sum(row)
@@ -35,8 +35,7 @@ with open("ALL_CHANGES.txt", "r") as data:
         previousValue = categorize(move)
     coef = normalize(coef)
 
-for row in coef:
-    print(sum(row))
+print(coef)
 
 
 
