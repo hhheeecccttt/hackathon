@@ -142,9 +142,9 @@ if historical_returns:
             upper = boundaries[i+1]
             
             if lower == float('-inf'):
-                label = f"< {(upper - 1) * 100:.1f}%"
+                label = f"< {(upper) * 100:.1f}%"
             elif upper == float('inf'):
-                label = f"> {(lower - 1) * 100:.1f}%"
+                label = f"> {(lower) * 100:.1f}%"
             else:
                 l_pct = (lower - 1) * 100
                 u_pct = (upper - 1) * 100
